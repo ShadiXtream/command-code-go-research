@@ -1,0 +1,10 @@
+{
+  "disabledSkills": [
+    "claude-delegate",
+    "codex-delegate",
+    "drill-me",
+    "grok-delegate",
+    "mem0",
+    "mem0-cli"
+  ]
+}
