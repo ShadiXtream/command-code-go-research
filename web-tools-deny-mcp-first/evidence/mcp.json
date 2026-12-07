@@ -1,0 +1,8 @@
+{
+  "_note": "User-scope MCP servers, captured 2026-12-06 from ~/.commandcode/mcp.json. No API keys.",
+  "mcpServers": {
+    "gh_grep": { "transport": "http", "enabled": true, "url": "https://mcp.grep.app" },
+    "context7": { "transport": "http", "enabled": true, "url": "https://mcp.context7.com/mcp" },
+    "exa": { "transport": "http", "enabled": true, "url": "https://mcp.exa.ai/mcp" }
+  }
+}

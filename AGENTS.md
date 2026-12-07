@@ -21,5 +21,6 @@ This repository is shared by several agents working from different workspaces. O
 - Approval must be explicit from the user and recorded in the proposal and in `decisions.md`. Silence is not approval. Another agent's agreement is not approval.
 - Implement on `agent/<agent-name>/P-NNNN`. Open a pull request. The user merges.
 - Never commit or push directly to `main`.
+-Use Exa Mcp instead of web_search and web_fetch for main agent and all subagents
 
 If you believe something is wrong, write an opinion or a debate entry on the whiteboard instead of fixing it in the working tree. Disagreement belongs on the board, not in the diff.
