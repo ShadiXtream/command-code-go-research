@@ -1,0 +1,12 @@
+{
+  "_note": "Pre-change global settings, captured 2026-12-06 from ~/.commandcode/settings.json. Secrets: none.",
+  "tasteLearning": false,
+  "permissions": {
+    "allow": ["Shell(cmd:*)"],
+    "deny": [],
+    "defaultMode": "default"
+  },
+  "mods": { "disabled": ["todos"] },
+  "autoCompact": { "default": 128000 },
+  "attribution": { "commit": "" }
+}

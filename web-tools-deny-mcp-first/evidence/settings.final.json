@@ -1,0 +1,26 @@
+{
+    "tasteLearning":  false,
+    "permissions":  {
+                        "allow":  [
+                                      "Shell(cmd:*)",
+                                      "mcp__exa__*",
+                                      "mcp__gh_grep__*",
+                                      "mcp__context7__*"
+                                  ],
+                        "deny":  [
+                                     "web_*"
+                                 ],
+                        "defaultMode":  "default"
+                    },
+    "mods":  {
+                 "disabled":  [
+                                  "todos"
+                              ]
+             },
+    "autoCompact":  {
+                        "default":  128000
+                    },
+    "attribution":  {
+                        "commit":  ""
+                    }
+}

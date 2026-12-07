@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "exa": {
+      "transport": "stdio",
+      "enabled": true,
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.exa.ai/mcp"
+      ]
+    },
+    "webfetch": {
+      "transport": "stdio",
+      "enabled": true,
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ]
+    }
+  }
+}
